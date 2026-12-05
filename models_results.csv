@@ -1,0 +1,3 @@
+model,best_epoch,best_val_macro_f1,accuracy,macro_f1,saved_to
+LSTM,6,0.6508048540690571,0.6802,0.6519112221853365,E:\DEPI\DEPI 2\DEPI final project\lstm_best.pt
+RNN,8,0.6413976722809506,0.6866666666666666,0.6361967400545557,E:\DEPI\DEPI 2\DEPI final project\rnn_best.pt
